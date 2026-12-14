@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1882-process-tasks-using-servers](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1882-process-tasks-using-servers) |
 | [1929-concatenation-of-array](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1929-concatenation-of-array) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2256-minimum-average-difference](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1267-count-servers-that-communicate) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1463-cherry-pickup-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Siddhartha-karre/leetcode-solutions-DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
